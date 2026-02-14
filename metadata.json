@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Keecal - Calories from Food Photos",
+  "description": "Calculate calories and nutrition from food images using AI, featuring personalized fitness trainers and progress tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
